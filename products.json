@@ -1,0 +1,95 @@
+[
+  {
+    "id": 1,
+    "title": "Поло Tommy Hilfiger тёмно-синее",
+    "category": "polo",
+    "price": 1000,
+    "discountPercent": 10,
+    "rating": 4.7,
+    "isAvailable": true,
+    "image": "images/product1-640.jpg",
+    "description": "Поло из хлопкового пике в рельефную полоску, принт TOMMY NYC HILFIGER на груди, флажок на рукаве."
+  },
+  {
+    "id": 2,
+    "title": "Рубашка Tommy Hilfiger голубая",
+    "category": "shirts",
+    "price": 1500,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/product2-640.jpg",
+    "description": "Хлопковая рубашка с длинным рукавом и классическим воротником, вышитый флажок на груди."
+  },
+  {
+    "id": 3,
+    "title": "Рюкзак Tommy Hilfiger серый",
+    "category": "bags",
+    "price": 2000,
+    "discountPercent": 15,
+    "rating": 4.9,
+    "isAvailable": true,
+    "image": "images/product3-640.jpg",
+    "description": "Городской рюкзак с тиснением-монограммой, передним карманом на молнии и ручкой сверху."
+  },
+  {
+    "id": 4,
+    "title": "Поло Tommy Hilfiger классическое",
+    "category": "polo",
+    "price": 1200,
+    "discountPercent": 5,
+    "rating": 4.5,
+    "isAvailable": true,
+    "image": "images/product1-640.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Рубашка Tommy Hilfiger повседневная",
+    "category": "shirts",
+    "price": 1800,
+    "discountPercent": 10,
+    "rating": 4.6,
+    "isAvailable": false,
+    "image": "images/product2-640.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Рюкзак Tommy Hilfiger городской",
+    "category": "bags",
+    "price": 2500,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "isAvailable": true,
+    "image": "images/product3-640.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Поло Tommy Hilfiger спортивное",
+    "category": "polo",
+    "price": 1400,
+    "discountPercent": 20,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/product1-640.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Рубашка Tommy Hilfiger с воротником",
+    "category": "shirts",
+    "price": 2100,
+    "discountPercent": 5,
+    "rating": 4.4,
+    "isAvailable": false,
+    "image": "images/product2-640.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Рюкзак Tommy Hilfiger повседневный",
+    "category": "bags",
+    "price": 2300,
+    "discountPercent": 10,
+    "rating": 4.9,
+    "isAvailable": true,
+    "image": "images/product3-640.jpg"
+  }
+]
